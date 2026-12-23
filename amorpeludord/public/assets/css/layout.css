@@ -1,0 +1,605 @@
+/**
+ * TruequeRD - Layout & Navigation (Material Design 3 Specification)
+ * Desktop Header (Top App Bar) + Mobile Navigation Bar (M3 Specs)
+ */
+
+/* ==========================================================================
+   1. TOP APP BAR (Header Superior Fijo M3)
+   ========================================================================== */
+.app-header {
+    background-color: var(--md-sys-color-surface);
+    border-bottom: 1px solid var(--md-sys-color-outline-variant);
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    transition: background-color var(--md-sys-motion-duration-medium1) var(--md-sys-motion-easing-standard),
+                box-shadow var(--md-sys-motion-duration-medium1) var(--md-sys-motion-easing-standard);
+}
+
+.header-container {
+    max-width: 1240px;
+    height: 64px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+/* Brand Identity Box */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    user-select: none;
+    flex-shrink: 0;
+}
+
+.brand-icon-box {
+    width: 38px;
+    height: 38px;
+    border-radius: var(--md-sys-shape-corner-medium);
+    background: var(--md-sys-color-primary);
+    color: var(--md-sys-color-on-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: var(--md-sys-elevation-level1);
+    transition: transform var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard);
+}
+
+.brand:hover .brand-icon-box {
+    transform: rotate(15deg) scale(1.04);
+}
+
+.brand-icon-box .material-symbols-rounded {
+    color: var(--md-sys-color-on-primary);
+    font-size: 22px;
+}
+
+.brand-text-wrap {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.brand-title {
+    font: var(--md-sys-typescale-title-large);
+    font-weight: 700;
+    color: var(--md-sys-color-on-surface);
+    letter-spacing: -0.02em;
+}
+
+.brand-badge {
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    padding: 2px 8px;
+    border-radius: var(--md-sys-shape-corner-full);
+    font: var(--md-sys-typescale-label-small);
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Navegación de Escritorio M3 */
+.desktop-nav {
+    display: none;
+    align-items: center;
+    gap: 6px;
+}
+
+.desktop-nav-link {
+    text-decoration: none;
+    font: var(--md-sys-typescale-label-large);
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--md-sys-color-on-surface-variant);
+    padding: 8px 12px;
+    border-radius: var(--md-sys-shape-corner-full);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+    transition: background-color var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard),
+                color var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard);
+}
+
+/* M3 Dropdown Menu (Escritorio) */
+.ap-menu-wrap {
+    position: relative;
+}
+
+.ap-menu-dropdown {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    min-width: 230px;
+    background: var(--md-sys-color-surface-container-lowest);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    border-radius: var(--md-sys-shape-corner-large);
+    box-shadow: var(--md-sys-elevation-level2);
+    padding: 6px;
+    z-index: 60;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.ap-menu-dropdown--right {
+    left: auto;
+    right: 0;
+}
+
+.ap-menu-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: var(--md-sys-shape-corner-medium);
+    text-decoration: none;
+    color: var(--md-sys-color-on-surface);
+    font: var(--md-sys-typescale-label-large);
+    font-weight: 500;
+    white-space: nowrap;
+    transition: background-color 0.12s ease;
+}
+
+.ap-menu-item:hover,
+.ap-menu-item.active {
+    background: var(--md-sys-color-secondary-container);
+    color: var(--md-sys-color-on-secondary-container);
+}
+
+.ap-menu-divider {
+    height: 1px;
+    background: var(--md-sys-color-outline-variant);
+    margin: 4px 6px;
+}
+
+/* M3 Modal Bottom Sheet (Móvil) */
+.ap-sheet-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(28, 25, 23, 0.45);
+    z-index: 80;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.ap-bottom-sheet {
+    width: 100%;
+    max-width: 540px;
+    max-height: 82vh;
+    overflow-y: auto;
+    background: var(--md-sys-color-surface-container-lowest);
+    border-top-left-radius: var(--md-sys-shape-corner-extra-large);
+    border-top-right-radius: var(--md-sys-shape-corner-extra-large);
+    box-shadow: var(--md-sys-elevation-level4);
+    padding: 12px 16px 28px;
+}
+
+.ap-sheet-handle {
+    width: 36px;
+    height: 4px;
+    border-radius: 999px;
+    background: var(--md-sys-color-outline-variant);
+    margin: 0 auto 12px;
+}
+
+.ap-sheet-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4px 10px;
+    border-bottom: 1px solid var(--md-sys-color-outline-variant);
+    margin-bottom: 8px;
+}
+
+.ap-sheet-title {
+    font-family: var(--md-sys-typescale-font-brand);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--md-sys-color-on-surface);
+}
+
+.ap-sheet-close {
+    border: none;
+    background: var(--md-sys-color-surface-container-low);
+    color: var(--md-sys-color-on-surface);
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.ap-sheet-group-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--md-sys-color-on-surface-variant);
+    padding: 10px 12px 4px;
+}
+
+.desktop-nav-link:hover {
+    background-color: rgba(66, 73, 64, var(--md-sys-state-hover-state-layer-opacity));
+    color: var(--md-sys-color-on-surface);
+}
+
+.desktop-nav-link.active {
+    background-color: var(--md-sys-color-secondary-container);
+    color: var(--md-sys-color-on-secondary-container);
+    font-weight: 700;
+}
+
+.desktop-nav-link.active .material-symbols-rounded {
+    font-variation-settings: 'FILL' 1, 'wght' 600, 'GRAD' 0, 'opsz' 24;
+}
+
+.desktop-nav-link-cta {
+    text-decoration: none;
+    font: var(--md-sys-typescale-label-large);
+    font-size: 0.875rem;
+    font-weight: 700;
+    background: var(--md-sys-color-tertiary);
+    color: var(--md-sys-color-on-tertiary) !important;
+    padding: 8px 14px;
+    border-radius: var(--md-sys-shape-corner-full);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    box-shadow: var(--md-sys-elevation-level1);
+    transition: box-shadow var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard),
+                transform var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard),
+                background-color var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard);
+}
+
+.desktop-nav-link-cta:hover {
+    box-shadow: var(--md-sys-elevation-level2);
+    transform: translateY(-1px);
+}
+
+.desktop-nav-link-cta:active {
+    box-shadow: var(--md-sys-elevation-level0);
+    transform: translateY(0);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.header-user-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--md-sys-color-on-surface);
+    font: var(--md-sys-typescale-label-large);
+    font-weight: 600;
+    padding: 4px 12px 4px 4px;
+    border-radius: var(--md-sys-shape-corner-full);
+    transition: background-color var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard);
+}
+
+.header-user-link:hover {
+    background-color: var(--md-sys-color-surface-container-high);
+}
+
+.header-admin-badge {
+    padding: 6px 12px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: var(--md-sys-shape-corner-full);
+}
+
+/* ==========================================================================
+   2. CONTENEDORES PRINCIPALES DE LA APLICACIÓN
+   ========================================================================== */
+.app-container {
+    max-width: 1080px;
+    margin: 24px auto;
+    padding: 0 20px;
+}
+
+.app-container-narrow {
+    max-width: 560px;
+    margin: 24px auto;
+    padding: 0 20px;
+}
+
+/* ==========================================================================
+   3. M3 NAVIGATION BAR (Barra de Navegación Inferior Fija para Móviles)
+   Especificaciones Oficiales Material You:
+   - Altura: 80px
+   - Indicador de estado píldora activa: 64px x 32px
+   - Superficie: surface-container
+   - Iconos: 24px con toggle FILL 0 -> 1 en activo
+   ========================================================================== */
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+    background-color: var(--md-sys-color-surface-container);
+    border-top: 1px solid var(--md-sys-color-outline-variant);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    z-index: 50;
+    padding: 0 8px calc(env(safe-area-inset-bottom, 0px));
+    box-shadow: var(--md-sys-elevation-level2);
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    flex: 1;
+    height: 100%;
+    color: var(--md-sys-color-on-surface-variant);
+    cursor: pointer;
+    user-select: none;
+    position: relative;
+    padding: 12px 0 16px;
+    transition: color var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard);
+}
+
+/* Indicador Píldora M3 */
+.nav-indicator {
+    width: 64px;
+    height: 32px;
+    border-radius: var(--md-sys-shape-corner-large);
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 4px;
+    transition: background-color var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard),
+                width var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard);
+}
+
+.nav-indicator .material-symbols-rounded {
+    font-size: 24px;
+    color: var(--md-sys-color-on-surface-variant);
+    transition: color var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard),
+                font-variation-settings var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard);
+}
+
+.nav-label {
+    font: var(--md-sys-typescale-label-medium);
+    font-weight: 500;
+    line-height: 1;
+    text-align: center;
+    color: var(--md-sys-color-on-surface-variant);
+    transition: color var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard),
+                font-weight var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard);
+}
+
+/* Estado Activo M3 */
+.nav-item.active .nav-indicator {
+    background-color: var(--md-sys-color-secondary-container);
+}
+
+.nav-item.active .nav-indicator .material-symbols-rounded {
+    color: var(--md-sys-color-on-secondary-container);
+    font-variation-settings: 'FILL' 1, 'wght' 600, 'GRAD' 0, 'opsz' 24;
+}
+
+.nav-item.active .nav-label {
+    color: var(--md-sys-color-on-surface);
+    font-weight: 700;
+}
+
+/* Hover State Layer M3 */
+.nav-item:hover .nav-indicator {
+    background-color: rgba(66, 73, 64, var(--md-sys-state-hover-state-layer-opacity));
+}
+
+.nav-item.active:hover .nav-indicator {
+    background-color: var(--md-sys-color-secondary-container);
+}
+
+/* Botón Central Destacado M3 (Extended FAB / Action Highlight) */
+.nav-item-highlight .nav-indicator {
+    background-color: var(--md-sys-color-tertiary-container);
+}
+
+.nav-item-highlight .nav-indicator .material-symbols-rounded {
+    color: var(--md-sys-color-on-tertiary-container);
+    font-variation-settings: 'FILL' 1, 'wght' 700, 'GRAD' 0, 'opsz' 24;
+}
+
+.nav-item-highlight .nav-label {
+    color: var(--md-sys-color-tertiary);
+    font-weight: 700;
+}
+
+.nav-item-highlight.active .nav-indicator {
+    background-color: var(--md-sys-color-tertiary);
+}
+
+.nav-item-highlight.active .nav-indicator .material-symbols-rounded {
+    color: var(--md-sys-color-on-tertiary);
+}
+
+/* ==========================================================================
+   4. RESPONSIVE MEDIA QUERIES & GRILLAS
+   ========================================================================== */
+.desktop-only,
+.desktop-flex-only {
+    display: none !important;
+}
+
+.mobile-only {
+    display: inline-block !important;
+}
+
+@media (min-width: 960px) {
+    .desktop-nav {
+        display: flex;
+    }
+    .bottom-nav {
+        display: none !important;
+    }
+    body {
+        padding-bottom: 32px; /* Sin padding móvil en pantallas grandes */
+    }
+    .desktop-only {
+        display: inline-block !important;
+    }
+    .desktop-flex-only {
+        display: inline-flex !important;
+    }
+    .mobile-only {
+        display: none !important;
+    }
+}
+
+/* Grillas Responsive del Sistema */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+@media (min-width: 640px) {
+    .grid-2 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 900px) {
+    .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Footer & PWA Install Button */
+.app-footer {
+    border-top: 1px solid var(--md-sys-color-outline-variant, #E2DDD2);
+    background: var(--md-sys-color-surface-container-low, #F8F5EE);
+    padding: 20px 16px;
+    margin-top: 32px;
+}
+
+.app-footer__inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.app-footer__brand {
+    font-size: 0.875rem;
+    color: var(--md-sys-color-on-surface-variant, #57534E);
+}
+
+.app-install-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 18px;
+    border-radius: 999px;
+    border: 1px solid var(--md-sys-color-primary, #1B4332);
+    background: var(--md-sys-color-primary, #1B4332);
+    color: var(--md-sys-color-on-primary, #FFFFFF);
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: opacity 0.15s ease;
+}
+
+.app-install-btn:hover {
+    opacity: 0.92;
+}
+
+.app-install-btn:disabled {
+    opacity: 0.65;
+    cursor: default;
+}
+
+.app-install-hint {
+    max-width: 1200px;
+    margin: 10px auto 0;
+    font-size: 0.8125rem;
+    color: var(--md-sys-color-on-surface-variant, #57534E);
+}
+
+@media (max-width: 899px) {
+    .app-footer {
+        padding-bottom: 92px;
+    }
+}
+
+.app-footer__brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.app-footer__logo {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    object-fit: cover;
+    display: block;
+    flex-shrink: 0;
+}
+
+.brand-icon-box {
+    background: #000000 !important;
+    overflow: hidden;
+}
+
+.brand-logo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}

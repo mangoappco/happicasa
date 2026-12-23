@@ -1,0 +1,21 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Denegar acceso directo a directorios y archivos sensibles
+    RewriteRule ^(\.git|\.env|config|app|database|storage/logs) - [F,L]
+
+    # Permitir acceso directo a storage/uploads si existe el archivo físicamente
+    RewriteCond %{REQUEST_FILENAME} -f
+    RewriteRule ^storage/uploads/(.*)$ storage/uploads/$1 [L]
+
+    # Si la petición es hacia /public, dejar pasar si existe
+    RewriteRule ^public/(.*)$ public/$1 [L]
+
+    # Redirigir todo lo demás al Front Controller en /public/index.php
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/index.php?url=$1 [QSA,L]
+</IfModule>
+
+<IfModule !mod_rewrite.c>
+    ErrorDocument 404 /public/index.php
+</IfModule>

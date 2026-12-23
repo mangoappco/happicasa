@@ -1,0 +1,45 @@
+# ==============================================================================
+# HappiCasaRD Ecosystem — Monorepo .gitignore (Windows / macOS / Linux)
+# ==============================================================================
+
+# 1. Secretos y entornos locales
+**/.env
+**/.env.*
+!**/.env.example
+**/config/env.local.php
+
+# 2. Archivos subidos en pruebas, documentos privados (KYC/diplomas) y logs
+**/storage/uploads/**
+!**/storage/uploads/.htaccess
+!**/storage/uploads/.gitkeep
+
+**/storage/private/**
+!**/storage/private/.htaccess
+!**/storage/private/.gitkeep
+
+**/storage/logs/**
+!**/storage/logs/.htaccess
+!**/storage/logs/.gitkeep
+
+**/public/uploads/**
+!**/public/uploads/.gitkeep
+
+# 3. Paquetes compilados de deploy y temporales
+/deploy/**
+!/deploy/.gitkeep
+*.zip
+*.bak
+*.tmp
+*.log
+
+# 4. Dependencias y cachés
+**/node_modules/
+**/vendor/
+
+# 5. Basura de sistema operativo y editores (Windows / macOS)
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,22 @@
+{
+  "name": "AmorPeludo - Bienestar Animal RD",
+  "short_name": "AmorPeludo",
+  "description": "Plataforma de servicios animales verificados, adopciones responsables, rescate y centros veterinarios en República Dominicana.",
+  "start_url": "../catalogo",
+  "display": "standalone",
+  "background_color": "#F8F5EE",
+  "theme_color": "#1B4332",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+/**
+ * TruequeRD - Authentication Styles (Material Design 3 Specification)
+ * OTP WhatsApp Login & Verification
+ */
+
+.auth-container {
+    max-width: 460px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+.auth-card {
+    text-align: center;
+    background: var(--md-sys-color-surface-container-low);
+    border-radius: var(--md-sys-shape-corner-extra-large);
+    padding: 36px 28px;
+    box-shadow: var(--md-sys-elevation-level1);
+    border: none;
+}
+
+.auth-icon-wrap {
+    margin-bottom: 16px;
+}
+
+.auth-icon {
+    font-size: 56px;
+    color: var(--md-sys-color-primary);
+}
+
+.auth-title {
+    font: var(--md-sys-typescale-headline-small);
+    font-weight: 700;
+    color: var(--md-sys-color-on-surface);
+    margin-bottom: 8px;
+}
+
+.auth-subtitle {
+    font: var(--md-sys-typescale-body-medium);
+    color: var(--md-sys-color-on-surface-variant);
+    margin-bottom: 24px;
+    line-height: 1.45;
+}
+
+.auth-phone-input-group {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.auth-country-code {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--md-sys-color-surface-container-high);
+    border: 1px solid var(--md-sys-color-outline);
+    border-radius: var(--md-sys-shape-corner-small);
+    padding: 0 16px;
+    font: var(--md-sys-typescale-title-small);
+    font-weight: 700;
+    color: var(--md-sys-color-on-surface);
+    user-select: none;
+}
+
+.auth-submit-btn {
+    margin-top: 12px;
+    font: var(--md-sys-typescale-label-large);
+    font-weight: 700;
+    padding: 14px 24px;
+    min-height: 48px;
+}
+
+.auth-footer-note {
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid var(--md-sys-color-outline-variant);
+    font: var(--md-sys-typescale-body-small);
+    color: var(--md-sys-color-on-surface-variant);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+/* Cajas OTP */
+.otp-boxes-wrap {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin: 24px 0;
+}
+
+.otp-box-input {
+    width: 50px;
+    height: 60px;
+    text-align: center;
+    font: var(--md-sys-typescale-headline-medium);
+    font-weight: 700;
+    border: 1px solid var(--md-sys-color-outline);
+    border-radius: var(--md-sys-shape-corner-small);
+    background: var(--md-sys-color-surface-container-lowest);
+    color: var(--md-sys-color-on-surface);
+    transition: all var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard);
+}
+
+.otp-box-input:focus {
+    border-color: var(--md-sys-color-primary);
+    box-shadow: 0 0 0 2px var(--md-sys-color-primary);
+    background: var(--md-sys-color-surface-container-low);
+    outline: none;
+}
+
+.otp-digit-input {
+    text-align: center !important;
+    font: var(--md-sys-typescale-headline-medium) !important;
+    font-weight: 800 !important;
+    letter-spacing: 8px !important;
+    padding: 12px !important;
+    border-radius: var(--md-sys-shape-corner-small) !important;
+}
+
+/* Banner Sandbox Simulado M3 */
+.sandbox-banner {
+    background: var(--md-sys-color-gold-container);
+    border: 1.5px dashed #B48400;
+    border-radius: var(--md-sys-shape-corner-medium);
+    padding: 16px;
+    margin-bottom: 24px;
+    color: var(--md-sys-color-on-gold-container);
+}
+
+.sandbox-banner-title {
+    font: var(--md-sys-typescale-label-large);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.sandbox-code {
+    cursor: pointer;
+    font-size: 1.9rem;
+    font-weight: 900;
+    letter-spacing: 6px;
+    background: #FFFFFF;
+    padding: 8px 18px;
+    border-radius: var(--md-sys-shape-corner-small);
+    display: inline-block;
+    margin: 8px 0;
+    border: 2px solid #B48400;
+    color: #5C3800;
+    user-select: all;
+    transition: transform var(--md-sys-motion-duration-short2) var(--md-sys-motion-easing-standard);
+}
+
+.sandbox-code:active {
+    transform: scale(0.96);
+}
+
+.btn-link {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    font: inherit;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}

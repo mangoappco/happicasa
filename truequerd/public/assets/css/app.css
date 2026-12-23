@@ -1,0 +1,18 @@
+/**
+ * TruequeRD - Main Application Stylesheet Bundle
+ * Cumple con la constitución AGENT.md (Arquitectura Modular Pura)
+ */
+
+@import url('tokens.css');
+@import url('reset.css');
+@import url('layout.css');
+@import url('components.css');
+@import url('pages/catalog.css');
+@import url('pages/profile.css');
+@import url('pages/chat.css');
+@import url('pages/barter.css');
+@import url('pages/admin.css');
+@import url('pages/auth.css');
+@import url('pages/b2b.css');
+@import url('pages/wallet.css');
+@import url('compat-m3.css');

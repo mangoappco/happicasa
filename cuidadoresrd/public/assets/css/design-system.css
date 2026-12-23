@@ -1,0 +1,16 @@
+/**
+ * TruequeRD - Material Design 3 Design System Master Bundle
+ * Redirige e integra la arquitectura modular M3.
+ */
+
+@import url('tokens.css');
+@import url('reset.css');
+@import url('layout.css');
+@import url('components.css');
+@import url('pages/catalog.css');
+@import url('pages/profile.css');
+@import url('pages/chat.css');
+@import url('pages/barter.css');
+@import url('pages/admin.css');
+@import url('pages/auth.css');
+@import url('compat-m3.css');

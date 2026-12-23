@@ -1,0 +1,123 @@
+/**
+ * TruequeRD - Profile & Identity Styles (Material Design 3 Specification)
+ */
+
+/* ==========================================================================
+   1. PERFIL PRINCIPAL
+   ========================================================================== */
+.profile-container {
+    max-width: 680px;
+    margin: 10px auto 40px;
+    padding: 0 8px;
+}
+
+.profile-identity-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 24px;
+    padding: 24px;
+    background: var(--md-sys-color-surface-container-low);
+    border-radius: var(--md-sys-shape-corner-large);
+    box-shadow: var(--md-sys-elevation-level1);
+}
+
+.profile-info-col {
+    min-width: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.profile-user-name {
+    font: var(--md-sys-typescale-headline-small);
+    font-weight: 700;
+    margin: 0;
+    color: var(--md-sys-color-on-surface);
+    letter-spacing: -0.015em;
+    line-height: 1.25;
+    word-break: break-word;
+    overflow-wrap: anywhere;
+}
+
+.profile-kyc-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.badge-kyc-chip {
+    padding: 4px 12px;
+    font: var(--md-sys-typescale-label-small);
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: var(--md-sys-shape-corner-full);
+}
+
+.badge-phone-verified {
+    background: var(--md-sys-color-primary-container);
+    color: var(--md-sys-color-on-primary-container);
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    border-radius: var(--md-sys-shape-corner-full);
+    padding: 4px 12px;
+    font: var(--md-sys-typescale-label-small);
+    font-weight: 700;
+    font-family: var(--md-sys-typescale-font-brand);
+}
+
+.profile-location-text {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    font: var(--md-sys-typescale-body-medium);
+    color: var(--md-sys-color-on-surface-variant);
+    line-height: 1.35;
+}
+
+.profile-bio-text {
+    font: var(--md-sys-typescale-body-large);
+    color: var(--md-sys-color-on-surface-variant);
+    line-height: 1.5;
+}
+
+/* Acciones de Perfil */
+.profile-actions-strip {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+}
+
+/* Sección de Reseñas y Opiniones (Data-to-Ink limpio con divisores 1px) */
+.reviews-section {
+    margin: 24px 0;
+    padding-top: 20px;
+    border-top: 1.5px solid var(--border-color);
+}
+
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.review-row {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.review-row:last-child {
+    border-bottom: none;
+}
+
+.review-comment-text {
+    font-size: 0.92rem;
+    color: var(--text-main);
+    line-height: 1.5;
+    margin: 4px 0 0 0;
+}

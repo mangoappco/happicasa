@@ -1,0 +1,16 @@
+# TruequeRD - Protección estricta de carpeta de uploads
+# Impide ejecución de PHP o scripts interpretados ante cualquier eventualidad
+Options -Indexes -ExecCGI
+RemoveHandler .php .phtml .php3 .php4 .php5 .php7 .php8 .phar .cgi .pl
+RemoveType .php .phtml .php3 .php4 .php5 .php7 .php8 .phar .cgi .pl
+
+<FilesMatch "(?i)\.(php|phtml|phar|sh|pl|cgi|py|exe|bat|cmd|js|html|htm)$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+
+# Permitir entrega exclusiva de imágenes legítimas WebP, JPEG, PNG
+<FilesMatch "(?i)\.(webp|jpg|jpeg|png|gif|svg|pdf)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>

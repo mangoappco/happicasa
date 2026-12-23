@@ -1,0 +1,116 @@
+/**
+ * TruequeRD - Admin Dashboard & Management Styles (Material Design 3 Specification)
+ */
+
+/* ==========================================================================
+   1. NAVEGACIÓN Y CABECERA DEL PANEL ADMIN
+   ========================================================================== */
+.admin-nav-card {
+    margin-bottom: 24px;
+    padding: 20px 24px;
+    background: var(--md-sys-color-surface-container-low);
+    border-radius: var(--md-sys-shape-corner-large);
+    box-shadow: var(--md-sys-elevation-level1);
+}
+
+.admin-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.admin-header-title-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.admin-header-icon {
+    color: var(--md-sys-color-primary);
+    font-size: 32px;
+}
+
+.admin-header-title {
+    font: var(--md-sys-typescale-headline-small);
+    font-weight: 700;
+    color: var(--md-sys-color-on-surface);
+    margin: 0;
+    line-height: 1.2;
+}
+
+.admin-header-subtitle {
+    font: var(--md-sys-typescale-body-small);
+    color: var(--md-sys-color-on-surface-variant);
+    margin-top: 2px;
+}
+
+/* Tabs de Navegación M3 */
+.admin-tabs-strip {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+}
+
+.admin-tab-link {
+    padding: 8px 18px !important;
+    font: var(--md-sys-typescale-label-large) !important;
+    font-weight: 600 !important;
+    text-decoration: none;
+    border-radius: var(--md-sys-shape-corner-full);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    color: var(--md-sys-color-on-surface-variant);
+    background: var(--md-sys-color-surface-container-high);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    transition: all var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard);
+}
+
+.admin-tab-link:hover {
+    background: var(--md-sys-color-surface-container-highest);
+    color: var(--md-sys-color-on-surface);
+}
+
+.admin-tab-link.active {
+    background: var(--md-sys-color-secondary-container);
+    color: var(--md-sys-color-on-secondary-container);
+    border-color: transparent;
+    font-weight: 700 !important;
+}
+
+/* ==========================================================================
+   2. MÉTRICAS DEL DASHBOARD M3
+   ========================================================================== */
+.admin-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.metric-card-bordered {
+    padding: 20px;
+    border-radius: var(--md-sys-shape-corner-large);
+    background: var(--md-sys-color-surface-container-low);
+    box-shadow: var(--md-sys-elevation-level1);
+    position: relative;
+    overflow: hidden;
+}
+
+.metric-card-gold {
+    border-left: 4px solid var(--md-sys-color-gold);
+}
+
+.metric-card-green {
+    border-left: 4px solid var(--md-sys-color-primary);
+}
+
+.metric-card-terracotta {
+    border-left: 4px solid var(--md-sys-color-tertiary);
+}

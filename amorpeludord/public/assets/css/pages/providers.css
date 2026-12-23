@@ -1,0 +1,534 @@
+/**
+ * AmorPeludo - Estilos de Proveedores (Catálogo, Detalle y Registro)
+ * Estética editorial cálida y limpia (sin card-itis ni gradientes genéricos).
+ */
+
+.d-none {
+    display: none !important;
+}
+
+/* Hero / Cabecera compacta del Catálogo */
+.ap-hero {
+    padding: 1.25rem 0 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.ap-hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--md-sys-color-primary, #1B4332);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.5rem;
+}
+
+.ap-hero__title {
+    font-family: var(--md-sys-typescale-font-brand, 'Plus Jakarta Sans', sans-serif);
+    font-size: clamp(1.5rem, 3vw, 2.25rem);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--md-sys-color-on-surface, #1C1917);
+    margin-bottom: 0.5rem;
+}
+
+.ap-hero__subtitle {
+    color: var(--md-sys-color-on-surface-variant, #57534E);
+    font-size: 1rem;
+    max-width: 62ch;
+}
+
+/* Barra de Filtros */
+.ap-filters {
+    background: var(--md-sys-color-surface-container-lowest, #FFFFFF);
+    border: 1.5px solid var(--md-sys-color-outline-variant, #E2DDD2);
+    border-radius: var(--md-sys-shape-corner-large, 16px);
+    padding: 1rem 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.ap-filters__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 0.875rem;
+    align-items: end;
+}
+
+.ap-filters__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-top: 0.875rem;
+    padding-top: 0.875rem;
+    border-top: 1px solid var(--md-sys-color-outline-variant);
+}
+
+.ap-checkbox-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    color: var(--md-sys-color-on-surface);
+    cursor: pointer;
+}
+
+/* Bloque 2: Contenedor del embudo (usa .catalog-search-bar oficial M3 de catalog.css) */
+.ap-funnel-form {
+    margin-bottom: 1.25rem;
+    max-width: 100%;
+    min-width: 0;
+}
+
+/* Bloque 3: Chips de categorías en 1 sola fila horizontal */
+.ap-category-strip {
+    display: flex;
+    flex-wrap: nowrap;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 8px;
+    margin-bottom: 14px;
+    padding-bottom: 2px;
+    -webkit-overflow-scrolling: touch;
+}
+
+.ap-category-strip::-webkit-scrollbar {
+    display: none;
+}
+
+.ap-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0.4375rem 0.9rem;
+    border-radius: 999px;
+    border: 1.5px solid var(--md-sys-color-outline-variant);
+    background: var(--md-sys-color-surface-container-lowest);
+    color: var(--md-sys-color-on-surface);
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-decoration: none;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.ap-chip:hover {
+    border-color: var(--md-sys-color-primary);
+}
+
+.ap-chip--active {
+    background: var(--md-sys-color-primary);
+    border-color: var(--md-sys-color-primary);
+    color: #FFFFFF;
+}
+
+/* Bloque 4: Filtros secundarios alineados en Grid (4 o 5 columnas iguales) */
+.ap-secondary-filters {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.ap-secondary-filters--5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+@media (max-width: 768px) {
+    .ap-secondary-filters,
+    .ap-secondary-filters--5 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.ap-secondary-control {
+    height: 44px !important;
+    min-height: 44px !important;
+    border-radius: 12px !important;
+    border: 1.5px solid var(--md-sys-color-outline-variant) !important;
+    background: var(--md-sys-color-surface-container-lowest) !important;
+    color: var(--md-sys-color-on-surface);
+    font-size: 0.875rem;
+    font-weight: 500;
+    padding: 0 12px !important;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.ap-toggle-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 44px;
+    border-radius: 12px;
+    border: 1.5px solid var(--md-sys-color-outline-variant);
+    background: var(--md-sys-color-surface-container-lowest);
+    color: var(--md-sys-color-on-surface);
+    font-size: 0.875rem;
+    font-weight: 600;
+    padding: 0 12px;
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.ap-toggle-chip:hover {
+    border-color: var(--md-sys-color-primary);
+}
+
+.ap-toggle-chip.is-active {
+    background: var(--md-sys-color-primary);
+    border-color: var(--md-sys-color-primary);
+    color: #FFFFFF;
+}
+
+/* Grid de Proveedores (3 columnas en escritorio para evitar estiramiento) */
+.ap-providers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+@media (max-width: 960px) {
+    .ap-providers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 620px) {
+    .ap-providers-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.ap-provider-card {
+    display: flex;
+    flex-direction: column;
+    background: var(--md-sys-color-surface-container-lowest);
+    border: 1.5px solid var(--md-sys-color-outline-variant);
+    border-radius: var(--md-sys-shape-corner-large);
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.ap-provider-card:hover {
+    border-color: var(--md-sys-color-primary);
+    transform: translateY(-2px);
+}
+
+.ap-provider-card__media {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    background: var(--md-sys-color-surface);
+    overflow: hidden;
+}
+
+.ap-provider-card__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.ap-provider-card__badge-vet {
+    position: absolute;
+    top: 0.75rem;
+    left: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.25rem 0.625rem;
+    border-radius: 999px;
+    background: var(--md-sys-color-primary);
+    color: #FFFFFF;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.ap-provider-card__badge-today {
+    position: absolute;
+    bottom: 0.75rem;
+    right: 0.75rem;
+    padding: 0.25rem 0.625rem;
+    border-radius: 999px;
+    background: #FFFFFF;
+    border: 1px solid var(--md-sys-color-outline-variant);
+    color: var(--md-sys-color-primary);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.ap-provider-card__body {
+    padding: 1rem 1.125rem 1.125rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex: 1;
+}
+
+.ap-provider-card__header {
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+}
+
+.ap-provider-card__avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1.5px solid var(--md-sys-color-outline-variant);
+    flex-shrink: 0;
+}
+
+.ap-provider-card__name {
+    font-family: var(--md-sys-typescale-font-brand);
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--md-sys-color-on-surface);
+    margin: 0;
+}
+
+.ap-provider-card__title {
+    font-size: 0.875rem;
+    color: var(--md-sys-color-on-surface-variant);
+    margin: 0;
+}
+
+.ap-provider-card__meta {
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+    font-size: 0.8125rem;
+    color: var(--md-sys-color-on-surface-variant);
+}
+
+.ap-provider-card__services {
+    font-size: 0.8125rem;
+    color: var(--md-sys-color-primary);
+    font-weight: 500;
+}
+
+.ap-provider-card__footer {
+    margin-top: auto;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--md-sys-color-outline-variant);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 0.875rem;
+}
+
+.ap-provider-card__price {
+    font-weight: 700;
+    color: var(--md-sys-color-on-surface);
+}
+
+.ap-provider-card__verified {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    color: var(--md-sys-color-primary);
+    font-size: 0.8125rem;
+    font-weight: 600;
+}
+
+/* Detalle del Proveedor */
+.ap-detail-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .ap-detail-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+.ap-surface {
+    background: var(--md-sys-color-surface-container-lowest);
+    border: 1.5px solid var(--md-sys-color-outline-variant);
+    border-radius: var(--md-sys-shape-corner-large);
+    padding: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+.ap-detail-cover {
+    width: 100%;
+    max-height: 300px;
+    aspect-ratio: 16 / 7;
+    object-fit: cover;
+    border-radius: var(--md-sys-shape-corner-medium);
+    margin-bottom: 1.25rem;
+    border: 1.5px solid var(--md-sys-color-outline-variant);
+}
+
+.ap-trust-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 0.75rem 0 1rem;
+}
+
+.ap-trust-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.375rem 0.75rem;
+    border-radius: 999px;
+    background: var(--md-sys-color-surface);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    color: var(--md-sys-color-primary);
+    font-size: 0.8125rem;
+    font-weight: 600;
+}
+
+.ap-service-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+}
+
+.ap-service-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.625rem;
+    padding: 0.75rem;
+    border: 1.5px solid var(--md-sys-color-outline-variant);
+    border-radius: var(--md-sys-shape-corner-medium);
+    background: var(--md-sys-color-surface);
+}
+
+/* Formulario de Registro de Proveedor */
+.ap-form-container {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.ap-services-checkbox-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 0.75rem;
+}
+
+.ap-service-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.625rem;
+    padding: 0.875rem;
+    border: 1.5px solid var(--md-sys-color-outline-variant);
+    border-radius: var(--md-sys-shape-corner-medium);
+    background: var(--md-sys-color-surface-container-lowest);
+    cursor: pointer;
+}
+
+.ap-service-option__title {
+    display: block;
+    font-weight: 600;
+    color: var(--md-sys-color-on-surface);
+}
+
+.ap-service-option__desc {
+    display: block;
+    font-size: 0.8125rem;
+    color: var(--md-sys-color-on-surface-variant);
+    margin-top: 0.125rem;
+}
+
+.ap-vet-alert {
+    border: 1.5px solid var(--md-sys-color-tertiary);
+    background: #FFF7F4;
+    border-radius: var(--md-sys-shape-corner-medium);
+    padding: 1rem 1.125rem;
+    margin-top: 1rem;
+}
+
+.ap-status-banner {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 1rem 1.125rem;
+    border-radius: var(--md-sys-shape-corner-medium);
+    border: 1.5px solid var(--md-sys-color-outline-variant);
+    background: var(--md-sys-color-surface-container-lowest);
+    margin-bottom: 1.25rem;
+}
+
+.ap-status-banner--warning {
+    border-color: var(--md-sys-color-tertiary);
+    background: #FFF7F4;
+}
+
+.ap-status-banner--success {
+    border-color: var(--md-sys-color-primary);
+    background: #F0F7F3;
+}
+
+/* Admin Verificaciones */
+.ap-doc-preview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.875rem;
+    margin: 0.875rem 0;
+}
+
+.ap-doc-preview {
+    border: 1.5px solid var(--md-sys-color-outline-variant);
+    border-radius: var(--md-sys-shape-corner-medium);
+    overflow: hidden;
+    background: var(--md-sys-color-surface);
+}
+
+.ap-doc-preview img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+}
+
+.ap-doc-preview__caption {
+    padding: 0.4375rem 0.625rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--md-sys-color-on-surface-variant);
+}
+
+.ap-admin-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.625rem;
+    align-items: center;
+    margin-top: 0.75rem;
+}
+
+/* Barra estándar de regreso en vistas de detalle (espaciado y tamaño uniforme) */
+.ap-back-bar {
+    display: flex;
+    align-items: center;
+    margin: 0 0 20px 0;
+}
+
+.ap-back-bar .btn {
+    width: auto;
+}
+
+.ap-empty-state {
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    background: var(--md-sys-color-surface-container-lowest);
+    border: 1.5px solid var(--md-sys-color-outline-variant);
+    border-radius: var(--md-sys-shape-corner-large);
+}

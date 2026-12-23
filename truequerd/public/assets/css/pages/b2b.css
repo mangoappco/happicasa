@@ -1,0 +1,170 @@
+/**
+ * TruequeRD - Comercios Locales B2B (Fase 2 - M1)
+ * Cumple estrictamente con anti-ai-slop y tokens.css
+ */
+
+.badge-b2b {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #DCFCE7;
+    color: #14532D;
+    border: 1px solid #86EFAC;
+    padding: 3px 10px;
+    border-radius: var(--radius-full);
+    font-size: 0.76rem;
+    font-weight: 700;
+}
+
+.b2b-directory-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 18px;
+}
+
+.b2b-store-card {
+    background: var(--surface);
+    border: 1.5px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.b2b-store-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 0 var(--shadow-color);
+}
+
+.b2b-store-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.b2b-store-title {
+    font-family: var(--font-heading);
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin: 0 0 4px 0;
+    line-height: 1.25;
+}
+
+.b2b-store-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    padding-top: 10px;
+    border-top: 1px solid var(--border-color);
+}
+
+.b2b-meta-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.b2b-store-footer {
+    margin-top: auto;
+    padding-top: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+/* Vitrina Pública del Comercio (/comercio/{slug}) */
+.b2b-storefront-header {
+    padding: 24px 0;
+    border-bottom: 1.5px solid var(--border-color);
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+@media (min-width: 768px) {
+    .b2b-storefront-header {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+    }
+}
+
+.b2b-storefront-identity {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    flex: 1;
+    min-width: 0;
+}
+
+.b2b-storefront-title {
+    font-family: var(--font-heading);
+    font-size: 1.65rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--text-main);
+    margin: 0 0 6px 0;
+}
+
+.b2b-storefront-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.b2b-storefront-bio {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.55;
+    margin: 0 0 14px 0;
+    max-width: 680px;
+}
+
+.b2b-storefront-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-size: 0.86rem;
+    color: var(--text-main);
+}
+
+.b2b-storefront-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 220px;
+}
+
+.b2b-status-banner {
+    padding: 16px 20px;
+    border-radius: var(--radius-md);
+    border: 1.5px solid var(--border-color);
+    background: var(--surface-soft);
+    margin-bottom: 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.b2b-status-banner.approved {
+    background: #F0FDF4;
+    border-color: #86EFAC;
+}
+
+.b2b-status-banner.pending {
+    background: #FFFBEB;
+    border-color: #FDE68A;
+}
+
+.b2b-status-banner.rejected {
+    background: #FEF2F2;
+    border-color: #FECACA;
+}

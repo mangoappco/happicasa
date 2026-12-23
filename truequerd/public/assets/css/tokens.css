@@ -1,0 +1,254 @@
+/**
+ * TruequeRD - Material Design 3 (M3) Design System Tokens
+ * Google Material Design 3 Specification (Material You)
+ * Tonal Palettes harmonized with Dominican Circular Economy Identity
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Roboto:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400..700,0..1,0');
+
+:root {
+    /* ==========================================================================
+       1. M3 COLOR SYSTEM (Tonal Palettes & Semantic Roles)
+       Seed Colors:
+         Primary: #14532D (Verde Ceiba / Bosque Circular Dominicano)
+         Secondary: #4D644F (Olivo Comunitario y Sabana)
+         Tertiary: #B8431F (Terracota / Cayena Caribeña Dinámica)
+         Neutral / Surface: Warm Alabastro Linen (#FAF8F5 / #F4F0EA)
+       ========================================================================== */
+
+    /* --- Primary Roles --- */
+    --md-sys-color-primary: #14532D;
+    --md-sys-color-on-primary: #FFFFFF;
+    --md-sys-color-primary-container: #CEE9D5;
+    --md-sys-color-on-primary-container: #00210E;
+    --md-sys-color-inverse-primary: #82D79A;
+
+    /* --- Secondary Roles --- */
+    --md-sys-color-secondary: #4D644F;
+    --md-sys-color-on-secondary: #FFFFFF;
+    --md-sys-color-secondary-container: #CFE9CF;
+    --md-sys-color-on-secondary-container: #0B1F10;
+
+    /* --- Tertiary Roles (Acción / Trueque Dinámico) --- */
+    --md-sys-color-tertiary: #B8431F;
+    --md-sys-color-on-tertiary: #FFFFFF;
+    --md-sys-color-tertiary-container: #FFDBCF;
+    --md-sys-color-on-tertiary-container: #3B0900;
+
+    /* --- Error Roles --- */
+    --md-sys-color-error: #BA1A1A;
+    --md-sys-color-on-error: #FFFFFF;
+    --md-sys-color-error-container: #FFDAD6;
+    --md-sys-color-on-error-container: #410002;
+
+    /* --- Surface & Container Roles (Tonal Elevation Hierarchy) --- */
+    --md-sys-color-surface: #FAF8F5;
+    --md-sys-color-on-surface: #1B1C19;
+    --md-sys-color-surface-variant: #E1E4DC;
+    --md-sys-color-on-surface-variant: #424940;
+
+    --md-sys-color-surface-container-lowest: #FFFFFF;
+    --md-sys-color-surface-container-low: #F5F3EF;
+    --md-sys-color-surface-container: #EFECE6;
+    --md-sys-color-surface-container-high: #E8E5DF;
+    --md-sys-color-surface-container-highest: #E2DFD9;
+
+    --md-sys-color-surface-dim: #DCD9D3;
+    --md-sys-color-surface-bright: #FAF8F5;
+    --md-sys-color-surface-tint: var(--md-sys-color-primary);
+
+    /* --- Neutral & Outline Roles --- */
+    --md-sys-color-outline: #727970;
+    --md-sys-color-outline-variant: #C2C8BE;
+    --md-sys-color-background: #FAF8F5;
+    --md-sys-color-on-background: #1B1C19;
+
+    --md-sys-color-inverse-surface: #30312D;
+    --md-sys-color-inverse-on-surface: #F2F0EA;
+    --md-sys-color-scrim: #000000;
+    --md-sys-color-shadow: #000000;
+
+    /* --- Custom Brand Accent Highlights --- */
+    --md-sys-color-gold: #B48400;
+    --md-sys-color-gold-container: #FFDF8E;
+    --md-sys-color-on-gold-container: #261900;
+
+    /* ==========================================================================
+       2. M3 ELEVATION SYSTEM (Box Shadows & Tonal Depth)
+       ========================================================================== */
+    --md-sys-elevation-level0: none;
+    --md-sys-elevation-level1: 0px 1px 3px 1px rgba(27, 28, 25, 0.08), 0px 1px 2px 0px rgba(27, 28, 25, 0.12);
+    --md-sys-elevation-level2: 0px 2px 6px 2px rgba(27, 28, 25, 0.08), 0px 1px 2px 0px rgba(27, 28, 25, 0.12);
+    --md-sys-elevation-level3: 0px 4px 8px 3px rgba(27, 28, 25, 0.08), 0px 1px 3px 0px rgba(27, 28, 25, 0.12);
+    --md-sys-elevation-level4: 0px 6px 10px 4px rgba(27, 28, 25, 0.08), 0px 2px 3px 0px rgba(27, 28, 25, 0.12);
+    --md-sys-elevation-level5: 0px 8px 12px 6px rgba(27, 28, 25, 0.08), 0px 4px 4px 0px rgba(27, 28, 25, 0.12);
+
+    /* ==========================================================================
+       3. M3 SHAPE SYSTEM (Corner Radii)
+       ========================================================================== */
+    --md-sys-shape-corner-none: 0px;
+    --md-sys-shape-corner-extra-small: 4px;
+    --md-sys-shape-corner-small: 8px;
+    --md-sys-shape-corner-medium: 12px;
+    --md-sys-shape-corner-large: 16px;
+    --md-sys-shape-corner-extra-large: 28px;
+    --md-sys-shape-corner-full: 9999px;
+
+    /* ==========================================================================
+       4. M3 TYPOGRAPHY SCALE (Google Typescale Specs)
+       ========================================================================== */
+    --md-sys-typescale-font-brand: 'Plus Jakarta Sans', Roboto, system-ui, -apple-system, sans-serif;
+    --md-sys-typescale-font-plain: 'DM Sans', Roboto, system-ui, -apple-system, sans-serif;
+
+    /* Display */
+    --md-sys-typescale-display-large: 400 3.5625rem / 4rem var(--md-sys-typescale-font-brand);
+    --md-sys-typescale-display-medium: 400 2.8125rem / 3.25rem var(--md-sys-typescale-font-brand);
+    --md-sys-typescale-display-small: 400 2.25rem / 2.75rem var(--md-sys-typescale-font-brand);
+
+    /* Headline */
+    --md-sys-typescale-headline-large: 600 2rem / 2.5rem var(--md-sys-typescale-font-brand);
+    --md-sys-typescale-headline-medium: 600 1.75rem / 2.25rem var(--md-sys-typescale-font-brand);
+    --md-sys-typescale-headline-small: 600 1.5rem / 2rem var(--md-sys-typescale-font-brand);
+
+    /* Title */
+    --md-sys-typescale-title-large: 600 1.375rem / 1.75rem var(--md-sys-typescale-font-brand);
+    --md-sys-typescale-title-medium: 600 1rem / 1.5rem var(--md-sys-typescale-font-brand);
+    --md-sys-typescale-title-small: 600 0.875rem / 1.25rem var(--md-sys-typescale-font-brand);
+
+    /* Body */
+    --md-sys-typescale-body-large: 400 1rem / 1.5rem var(--md-sys-typescale-font-plain);
+    --md-sys-typescale-body-medium: 400 0.875rem / 1.25rem var(--md-sys-typescale-font-plain);
+    --md-sys-typescale-body-small: 400 0.75rem / 1rem var(--md-sys-typescale-font-plain);
+
+    /* Label */
+    --md-sys-typescale-label-large: 600 0.875rem / 1.25rem var(--md-sys-typescale-font-brand);
+    --md-sys-typescale-label-medium: 600 0.75rem / 1rem var(--md-sys-typescale-font-brand);
+    --md-sys-typescale-label-small: 600 0.6875rem / 1rem var(--md-sys-typescale-font-brand);
+
+    /* ==========================================================================
+       5. M3 MOTION TOKENS (Easing curves & standard durations)
+       ========================================================================== */
+    --md-sys-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+    --md-sys-motion-easing-standard-decelerate: cubic-bezier(0, 0, 0.2, 1);
+    --md-sys-motion-easing-standard-accelerate: cubic-bezier(0.3, 0, 1, 1);
+    --md-sys-motion-easing-emphasized: cubic-bezier(0.2, 0, 0, 1);
+    --md-sys-motion-easing-emphasized-decelerate: cubic-bezier(0.05, 0.7, 0.1, 1);
+
+    --md-sys-motion-duration-short1: 50ms;
+    --md-sys-motion-duration-short2: 100ms;
+    --md-sys-motion-duration-short3: 150ms;
+    --md-sys-motion-duration-short4: 200ms;
+    --md-sys-motion-duration-medium1: 250ms;
+    --md-sys-motion-duration-medium2: 300ms;
+    --md-sys-motion-duration-medium3: 350ms;
+    --md-sys-motion-duration-medium4: 400ms;
+    --md-sys-motion-duration-long1: 450ms;
+    --md-sys-motion-duration-long2: 500ms;
+
+    /* ==========================================================================
+       6. M3 STATE LAYERS (Interactions)
+       ========================================================================== */
+    --md-sys-state-hover-state-layer-opacity: 0.08;
+    --md-sys-state-focus-state-layer-opacity: 0.12;
+    --md-sys-state-pressed-state-layer-opacity: 0.12;
+    --md-sys-state-dragged-state-layer-opacity: 0.16;
+
+    /* ==========================================================================
+       7. MAPEO DE COMPATIBILIDAD CON VISTAS EXISTENTES (Zero-Breakage)
+       ========================================================================== */
+    --bg-surface: var(--md-sys-color-surface-container-lowest);
+    --bg-canvas: var(--md-sys-color-surface);
+    --border-color: var(--md-sys-color-outline-variant);
+    --border-strong: var(--md-sys-color-outline);
+    --border-subtle: 1px solid var(--md-sys-color-outline-variant);
+
+    --shadow-color: rgba(27, 28, 25, 0.12);
+    --shadow-tactile: var(--md-sys-elevation-level1);
+    --shadow-tactile-pressed: var(--md-sys-elevation-level0);
+
+    --primary: var(--md-sys-color-primary);
+    --primary-hover: #0d3d20;
+    --primary-light: var(--md-sys-color-primary-container);
+
+    --accent: var(--md-sys-color-tertiary);
+    --accent-hover: #9e3516;
+    --accent-light: var(--md-sys-color-tertiary-container);
+
+    --gold-badge: var(--md-sys-color-gold);
+    --gold-light: var(--md-sys-color-gold-container);
+
+    --text-main: var(--md-sys-color-on-surface);
+    --text-muted: var(--md-sys-color-on-surface-variant);
+
+    --radius-sm: var(--md-sys-shape-corner-small);
+    --radius-md: var(--md-sys-shape-corner-large);
+    --radius-pill: var(--md-sys-shape-corner-full);
+
+    --font-heading: var(--md-sys-typescale-font-brand);
+    --font-body: var(--md-sys-typescale-font-plain);
+}
+
+/* Material Symbols Rounded Icon System Configuration */
+.material-symbols-rounded {
+    font-family: 'Material Symbols Rounded';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-smoothing: antialiased;
+    font-variation-settings: 'FILL' 0, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+    user-select: none;
+    transition: font-variation-settings var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
+                color var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard),
+                transform var(--md-sys-motion-duration-short4) var(--md-sys-motion-easing-standard);
+}
+
+.material-symbols-rounded.filled {
+    font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-rounded.sm {
+    font-size: 18px;
+}
+
+.material-symbols-rounded.md {
+    font-size: 24px;
+}
+
+.material-symbols-rounded.lg {
+    font-size: 32px;
+}
+
+.material-symbols-rounded.xl {
+    font-size: 48px;
+}
+
+.icon-success {
+    color: var(--md-sys-color-primary);
+}
+
+.icon-error {
+    color: var(--md-sys-color-error);
+}
+
+.icon-info {
+    color: #0284c7;
+}
+
+.icon-warning {
+    color: #d97706;
+}
+
+.icon-tertiary {
+    color: var(--md-sys-color-tertiary);
+}

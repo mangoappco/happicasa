@@ -1,0 +1,41 @@
+:root {
+    --hc-bg: #F8F6F2;
+    --hc-surface: #FFFFFF;
+    --hc-surface-soft: #F4F1EC;
+    --hc-border: #E2DDD2;
+    --hc-text: #1C1917;
+    --hc-text-muted: #57534E;
+
+    --hc-gold: #D4AF37;
+    --hc-gold-text: #1C1917;
+    --hc-gold-link: #8A6D0B;
+    --hc-gold-accent: #D4AF37;
+    --hc-gold-soft: #FBF3D5;
+    --hc-gold-on-soft: #5C4706;
+
+    --hc-care: #0F4C81;
+    --hc-care-soft: #DBEAFE;
+    --hc-care-on-soft: #0C2D48;
+
+    --hc-pets: #1B4332;
+    --hc-pets-soft: #D8F3DC;
+    --hc-pets-on-soft: #081C15;
+
+    --hc-trade: #C2410C;
+    --hc-trade-soft: #FFEDD5;
+    --hc-trade-on-soft: #431407;
+
+    --hc-ideas: #881337;
+    --hc-ideas-soft: #FFE4E6;
+    --hc-ideas-on-soft: #4C0519;
+
+    --hc-viajes: #C62828;
+    --hc-viajes-soft: #FEE2E2;
+    --hc-viajes-on-soft: #7F1D1D;
+
+    --hc-radius-lg: 16px;
+    --hc-radius-md: 12px;
+    --hc-radius-full: 9999px;
+    --hc-shadow-sm: 0 1px 3px rgba(28, 25, 23, 0.08);
+    --hc-shadow-md: 0 4px 12px rgba(28, 25, 23, 0.08);
+}

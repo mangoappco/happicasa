@@ -1,0 +1,11 @@
+# Cursor Rules for TruequeRD
+# Read AGENT.md as the sole source of architectural, design, and engineering truth.
+
+Before creating or editing any file in this project, you MUST read and strictly adhere to:
+- ./AGENT.md
+
+Key mandates:
+1. Pure PHP 8.2+ MVC with strict types, vanilla ES6+ JS, pure CSS3 modular architecture.
+2. ZERO inline CSS (no style="..."), ZERO inline JS (no onclick="..."), ZERO raw emojis (use Material Symbols Rounded).
+3. Use the defined palette: #FFFFFF, #F4F1EC, #E8E2D8, #DAD3C6, #CFC7B8, #14532D, #D95D39, #1C1917.
+4. Keep controllers thin; all database logic goes to app/Models/ with prepared PDO statements.

@@ -1,0 +1,3 @@
+# Denegación total de lectura y acceso a logs de sistema
+Order Deny,Allow
+Deny from all

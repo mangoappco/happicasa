@@ -1,0 +1,21 @@
+# Entorno
+.env
+config/.env
+
+# Logs y uploads de usuarios
+storage/logs/
+storage/uploads/*
+!storage/uploads/.gitkeep
+
+# Dependencias
+node_modules/
+
+# Sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cache
+*.log
+*.cache

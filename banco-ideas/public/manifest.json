@@ -1,0 +1,25 @@
+{
+  "name": "Banco de Ideas RD - HappiCasaRD",
+  "short_name": "BancoIdeasRD",
+  "description": "Plataforma dominicana para publicar, proteger, madurar y materializar ideas comunitarias y de emprendimiento.",
+  "start_url": "../ideas",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#F8F6F2",
+  "theme_color": "#881337",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

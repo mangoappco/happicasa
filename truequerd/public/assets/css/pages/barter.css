@@ -1,0 +1,195 @@
+/**
+ * TruequeRD - Barter Proposals & Creation Styles (Material Design 3 Specification)
+ */
+
+/* ==========================================================================
+   1. LISTADO DE MIS TRUEQUES
+   ========================================================================== */
+.barter-list-container {
+    max-width: 820px;
+    margin: 10px auto 40px;
+}
+
+.barter-header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.barter-header-title {
+    font: var(--md-sys-typescale-headline-small);
+    font-weight: 700;
+    color: var(--md-sys-color-on-surface);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.barter-header-desc {
+    font: var(--md-sys-typescale-body-medium);
+    color: var(--md-sys-color-on-surface-variant);
+    margin-top: 4px;
+}
+
+.barter-item-card-row {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+}
+
+.barter-item-thumb {
+    width: 64px;
+    height: 64px;
+    min-width: 64px;
+    min-height: 64px;
+    max-width: 64px;
+    max-height: 64px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: var(--md-sys-shape-corner-medium);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    flex-shrink: 0;
+}
+
+/* ==========================================================================
+   2. CONFIGURACIÓN DE PROPUESTA (BARTER CREATE)
+   ========================================================================== */
+.proposal-container {
+    max-width: 720px;
+    margin: 10px auto;
+}
+
+.proposal-target-card {
+    padding: 20px;
+    margin-bottom: 24px;
+    background: var(--md-sys-color-surface-container-low);
+    border-radius: var(--md-sys-shape-corner-large);
+    box-shadow: var(--md-sys-elevation-level1);
+    border: none;
+}
+
+.proposal-target-label {
+    font: var(--md-sys-typescale-label-small);
+    font-weight: 700;
+    color: var(--md-sys-color-on-surface-variant);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+/* Modos de Trueque (Segmented Button M3) */
+.barter-mode-selector {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.barter-mode-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 16px;
+    border-radius: var(--md-sys-shape-corner-large);
+    background: var(--md-sys-color-surface-container-high);
+    color: var(--md-sys-color-on-surface-variant);
+    border: 1px solid var(--md-sys-color-outline-variant);
+    cursor: pointer;
+    font: var(--md-sys-typescale-label-large);
+    font-weight: 600;
+    transition: all var(--md-sys-motion-duration-short3) var(--md-sys-motion-easing-standard);
+}
+
+.barter-mode-btn.active {
+    background: var(--md-sys-color-secondary-container);
+    color: var(--md-sys-color-on-secondary-container);
+    border-color: transparent;
+    font-weight: 700;
+}
+
+/* ==========================================================================
+   M4: LOGÍSTICA Y ENVÍOS INTERPROVINCIALES (Tracking en Trueque)
+   ========================================================================== */
+.shipment-section {
+    margin-top: 20px;
+    padding-top: 20px;
+    border-top: 1.5px solid var(--border-color);
+}
+
+.shipment-card {
+    background: var(--surface);
+    border: 1.5px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    margin-bottom: 14px;
+}
+
+.shipment-route-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-main);
+    margin: 10px 0;
+}
+
+.shipment-stepper {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin: 16px 0;
+}
+
+@media (max-width: 640px) {
+    .shipment-stepper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.shipment-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+    padding: 10px 6px;
+    border-radius: var(--radius-sm);
+    background: var(--surface-soft);
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+    font-size: 0.76rem;
+    font-weight: 600;
+}
+
+.shipment-step.done {
+    background: #F0FDF4;
+    border-color: #86EFAC;
+    color: #14532D;
+}
+
+.shipment-details-toggle {
+    margin-top: 12px;
+}
+
+.shipment-details-summary {
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--primary);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 0;
+    user-select: none;
+}
+
+.shipment-form-box {
+    margin-top: 12px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-color);
+}

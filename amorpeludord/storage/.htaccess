@@ -1,0 +1,7 @@
+# TruequeRD - Protección de almacenamiento y logs
+Options -Indexes
+
+<FilesMatch "(?i)\.(php|phtml|php3|php4|php5|php7|php8|phps|phar|sh|pl|cgi|py|exe|env|sql|log)$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>

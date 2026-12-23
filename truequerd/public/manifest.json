@@ -1,0 +1,32 @@
+{
+  "name": "TruequeRD - Economía Circular & Trueque Comunitario",
+  "short_name": "TruequeRD",
+  "description": "Ecosistema de trueque de bienes, intercambio de talentos y economía circular adaptado a República Dominicana.",
+  "start_url": "./catalogo",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F8F5EE",
+  "theme_color": "#14532D",
+  "lang": "es-DO",
+  "categories": ["shopping", "social", "lifestyle"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+/**
+ * TruequeRD - Wallet Comunitaria "Trukes" (Fase 3 - M5)
+ * Arquitectura Modular Pura (anti-ai-slop)
+ */
+
+.wallet-wrap {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 16px 40px 16px;
+}
+
+.wallet-balance-band {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    padding: 20px 0;
+    border-bottom: 1.5px solid var(--border-color);
+    margin-bottom: 24px;
+}
+
+.wallet-stat-box {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.wallet-stat-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+}
+
+.wallet-stat-value {
+    font-family: var(--font-heading);
+    font-size: 1.85rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--primary);
+}
+
+.wallet-stat-value.escrow {
+    color: #B45309;
+}
+
+.wallet-stat-value.neutral {
+    font-size: 1.35rem;
+    color: var(--text-main);
+}
+
+.ledger-section {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1.5px solid var(--border-color);
+}
+
+.ledger-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.ledger-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border-color);
+    flex-wrap: wrap;
+}
+
+.ledger-row:last-child {
+    border-bottom: none;
+}
+
+.ledger-amount-in {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 1.05rem;
+    color: var(--primary);
+}
+
+.ledger-amount-out {
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 1.05rem;
+    color: var(--accent);
+}
+
+.ledger-hash {
+    font-family: monospace;
+    font-size: 0.74rem;
+    color: var(--text-muted);
+}
